@@ -1,0 +1,18 @@
+ABC 2026 photo story - web folder version
+==========================================
+This folder is a complete small website: index.html + images/ + thumbs/ (about 24 MB, no file over 1 MB).
+Keep the three items together. To preview it, double-click index.html.
+
+Cloudflare Pages (easiest, free):
+ 1. Create a free Cloudflare account and open Workers & Pages.
+ 2. Create a Pages project and choose to upload your static files directly (no Git needed).
+ 3. Drag this whole folder (or the zip) onto the upload area and deploy.
+ 4. You get an address like https://your-project-name.pages.dev to share.
+
+GitHub Pages (free):
+ 1. Create a free GitHub account and a new public repository.
+ 2. Upload the contents of this folder (index.html, images, thumbs) with "Add file > Upload files".
+ 3. In the repository's Settings > Pages, publish from the main branch, root folder.
+ 4. Your site appears at https://your-user-name.github.io/your-repository-name/
+
+Anyone with the address can view the page; it needs no sign-in.
